@@ -1,5 +1,4 @@
-# [Pointer](https://github.com/Xkein/PatcherYRpp/blob/main/Helpers/Helpers.cs)
-A class represent the address of class or struct.
+[Pointer](https://github.com/Xkein/PatcherYRpp/blob/main/Helpers/Helpers.cs) is a class represent the address of class or struct.
 
 ## The reason we need such class are:
 1. We can not use T* to describe a member in class or struct unless use IntPtr Vaguely.
