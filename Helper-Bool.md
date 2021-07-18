@@ -1,3 +1,5 @@
+[Bool](https://github.com/Xkein/PatcherYRpp/blob/main/Helpers/Bool.cs) is a struct represent a bool type by byte.
+
 As [README.md](https://github.com/Xkein/PatcherYRpp#how-to-add-class-content-i-want) say:
 
 `In general, you can not write any Non-Blittable Types in struct, or you will get many strange problem.`
