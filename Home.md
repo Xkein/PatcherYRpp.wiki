@@ -9,3 +9,8 @@ This wiki will help you write your own C#YRpp.
 * [Bool](https://github.com/Xkein/PatcherYRpp/wiki/Helper-Bool)
 * [Pointer](https://github.com/Xkein/PatcherYRpp/wiki/Helper-Pointer)
 * [PointerHandle](https://github.com/Xkein/PatcherYRpp/wiki/Helper-PointerHandle)
+* [Cast](https://github.com/Xkein/PatcherYRpp/wiki/Helper-Cast)
+* [String](https://github.com/Xkein/PatcherYRpp/wiki/Helper-String)
+## Write YRpp Class
+* [Write YRpp Class](https://github.com/Xkein/PatcherYRpp/wiki/Write-YRpp-Class)
+* [Write YRpp Class Example](https://github.com/Xkein/PatcherYRpp/wiki/Write-YRpp-Class-Example)
