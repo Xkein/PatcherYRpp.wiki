@@ -7,4 +7,4 @@ Check and Convert pAbstract to pTechno.
 
 `public static bool CastToTechno(this Pointer<ObjectClass> pObject, out Pointer<TechnoClass> pTechno)`
 
-Check and Convert pObjectto pTechno.
+Check and Convert pObject to pTechno.
